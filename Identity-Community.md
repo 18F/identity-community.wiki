@@ -2,6 +2,8 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Upcoming Meetings
 
+21 July 2020: NGA and KeyCloak (2pm ET)
+
 ## Past Meetings
 
 ## Join
