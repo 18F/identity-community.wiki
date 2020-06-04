@@ -8,7 +8,7 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Join
 
-We have a public slack channel available at #identity-public (https://gsa-tts.slack.com/archives/C0ZMH8ZA9).  Request access [here.  ](https://docs.google.com/forms/d/e/1FAIpQLSfFoLTRV00g1iIEZv404wJ0BRwNc6CPKbyXMCeXLjDKDv9g4Q/viewform)
+We have a public slack channel available at [#identity-public.](https://gsa-tts.slack.com/archives/C0ZMH8ZA9) Request access [here.  ](https://docs.google.com/forms/d/e/1FAIpQLSfFoLTRV00g1iIEZv404wJ0BRwNc6CPKbyXMCeXLjDKDv9g4Q/viewform)
 
 ## What we do
 The Identity Community  will meet once a month for 30 minutes. In each meeting, a presenter will have the opportunity to share experiences for 15 minutes, followed by a 15 minute Q&A session. 
