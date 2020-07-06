@@ -1,4 +1,4 @@
-Government agencies are investing in a variety of identity solutions, including open source, and integrating with private and government service providers.   The Identity Community will allow agencies to share their innovations and successes, reducing the “cost of learning and innovating” across government.  
+Government agencies are investing in a variety of identity solutions, including open source, and integrating with private and government service providers.   The Identity Technical Community will allow agencies to share their innovations and successes, reducing the “cost of learning and innovating” across government.  
 
 ## Upcoming Meetings
 
