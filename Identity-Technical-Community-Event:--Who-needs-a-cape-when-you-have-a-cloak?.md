@@ -2,7 +2,7 @@ Who needs a cape when you have a cloak?
 
 Tuesday, 21 July 2020 at 2pm (ET)
 
-Developers from the National Geospatial-Intelligence Agency will share their work integrating KeyCloak with Identity Technical Community
+Developers from the National Geospatial-Intelligence Agency (NGA) will share their work integrating KeyCloak with Identity Technical Community
 
 The KeyCloak project has emerged as a leading open source identity and access management solution embracing modern identity and authorization standards. NGA developers will share the work they’ve done to integrate KeyCloak with Login.gov, some of the challenges they overcame along the way, and how they’re using this solution to facilitate collaboration with non-traditional partners.
 
