@@ -32,4 +32,8 @@ Meeting ID: 161 467 8787
 Password: 516547
 Find your local number: https://gsa.zoomgov.com/u/acqMTGHRiG
 
+Close Captioning: https://www.captionedtext.com/client/event.aspx?EventID=4510674&CustomerID=321
+
+
+
 
