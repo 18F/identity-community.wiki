@@ -1,17 +1,33 @@
-Who needs a cape when you have a cloak?
+Title
 
 Tuesday, 18 August 2020 at 2pm (ET)
 
-Developers from the National Geospatial-Intelligence Agency (NGA) will share their work integrating KeyCloak with Identity Technical Community
-
-The KeyCloak project has emerged as a leading open source identity and access management solution embracing modern identity and authorization standards. NGA developers will share the work they’ve done to integrate KeyCloak with Login.gov, some of the challenges they overcame along the way, and how they’re using this solution to facilitate collaboration with non-traditional partners.
+Description
 
 
-
-Bio: Dave A. is Chief Architect for NGA’s Digital Maker Services team. He occasionally writes (usually ugly) code, but spends most of his time working with real developers and sysadmins as they do the important work. His team is focused on helping other teams at NGA to move more quickly from concept to capability. Elliot I. is one of those “real developers” and has led NGA’s Keycloak integration work. He writes beautiful code (although he’s too humble to admit his code is beautiful). Whether it’s Java, Lua, Python, or Javascript, Elliot is a bit-wrangler extraordinaire.
+Bio: 
 
 Join:
 
-zoom info
+Topic: Identity Technical Community Event
+Time: Aug 18, 2020 12:00 PM Mountain Time (US and Canada)
 
-Close Captioning: https://www.captionedtext.com/client/event.aspx?EventID=4510674&CustomerID=321
+Join ZoomGov Meeting
+https://gsa.zoomgov.com/j/1617121424?pwd=VXlqL3orM3pwMUVIL1Nra0I5cnErUT09
+
+Meeting ID: 161 712 1424
+Passcode: 728664
+One tap mobile
++16692545252,,1617121424#,,,,,,0#,,728664# US (San Jose)
++16468287666,,1617121424#,,,,,,0#,,728664# US (New York)
+
+Dial by your location
+        +1 669 254 5252 US (San Jose)
+        +1 646 828 7666 US (New York)
+Meeting ID: 161 712 1424
+Passcode: 728664
+Find your local number: https://gsa.zoomgov.com/u/aLRbJMEPp
+
+
+
+Close Captioning: 
