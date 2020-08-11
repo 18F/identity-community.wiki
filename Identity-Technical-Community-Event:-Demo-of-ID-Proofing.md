@@ -1,4 +1,4 @@
-Title
+**Title**
 
 Tuesday, 18 August 2020 at 2pm (ET)
 
@@ -7,7 +7,7 @@ Description
 
 Bio: 
 
-Join:
+**Join via Zoom:**
 
 Topic: Identity Technical Community Event
 Time: Aug 18, 2020 12:00 PM Mountain Time (US and Canada)
@@ -30,4 +30,4 @@ Find your local number: https://gsa.zoomgov.com/u/aLRbJMEPp
 
 
 
-Close Captioning: 
+**Close Captioning:** https://www.captionedtext.com/client/event.aspx?EventID=4544300&CustomerID=321
