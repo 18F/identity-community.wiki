@@ -2,9 +2,12 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Upcoming Meetings
 
-[21 July 2020: NGA and KeyCloak](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:--Who-needs-a-cape-when-you-have-a-cloak%3F) (2pm ET)
+[18 August 2020: ](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Demo-of-ID-Proofing) (2pm ET)
+
 
 ## Past Meetings
+
+* [21 July 2020: NGA and KeyCloak](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:--Who-needs-a-cape-when-you-have-a-cloak%3F)
 
 ## Join
 
