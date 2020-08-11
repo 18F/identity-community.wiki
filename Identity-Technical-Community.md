@@ -2,7 +2,7 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Upcoming Meetings
 
-[18 August 2020: ](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Demo-of-ID-Proofing) (2pm ET)
+[18 August 2020: Demo of ID proofing](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Demo-of-ID-Proofing) (2pm ET)
 
 
 ## Past Meetings
