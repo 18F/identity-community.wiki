@@ -1,11 +1,10 @@
-**Title**
+**IAL2 proofing with Login.gov**
 
 Tuesday, 18 August 2020 at 2pm (ET)
 
-Description
+This will be a demo of Login.gov IAL2 proofing including technical Q&A.
 
-
-Bio: 
+Bio: Aaron Chapman is an AppDev engineer on the Login.gov partnerships team with 18 years experience across federal, healthcare and financial institutions. Hobbies include making memorable moments with family, board games, music and audio enthusiast. (edit
 
 **Join via Zoom:**
 
