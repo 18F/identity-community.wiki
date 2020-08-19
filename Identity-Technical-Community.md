@@ -2,11 +2,12 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Upcoming Meetings
 
-[18 August 2020: Demo of ID proofing](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Demo-of-ID-Proofing) (2pm ET)
+[15 September 2020: DOI Geoplatform](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-DOI-Geoplatform) (2pm ET)
 
 
 ## Past Meetings
 
+* [18 August 2020: Demo of ID proofing](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Demo-of-ID-Proofing)
 * [21 July 2020: NGA and KeyCloak](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:--Who-needs-a-cape-when-you-have-a-cloak%3F)
 
 ## Join
