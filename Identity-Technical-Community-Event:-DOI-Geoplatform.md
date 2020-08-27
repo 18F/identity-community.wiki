@@ -15,11 +15,3 @@ Lucas Scharenbroich: Mr. Sharenbroich is a Senior Application developer and Tech
  
 
 
-
- 
-
-Bio of any presenters.  
-
- 
-
-
