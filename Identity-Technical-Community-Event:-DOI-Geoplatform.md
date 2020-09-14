@@ -30,6 +30,8 @@ Meeting ID: 161 217 3978
 Passcode: 684741
 Find your local number: https://gsa.zoomgov.com/u/adSq8ljxjC
 
+CC: https://www.captionedtext.com/client/event.aspx?EventID=4578292&CustomerID=321
+
 
 
 
