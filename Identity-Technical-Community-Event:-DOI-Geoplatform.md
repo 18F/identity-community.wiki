@@ -11,6 +11,27 @@ Lucas Scharenbroich: Mr. Sharenbroich is a Senior Application developer and Tech
 
 **Join via Zoom:**
 
+Topic: ITC
+Time: Sep 15, 2020 12:00 PM Mountain Time (US and Canada)
+
+Join ZoomGov Meeting
+https://gsa.zoomgov.com/j/1612173978?pwd=OUR6dU4waDhhektwblZDWWVZcHNZdz09
+
+Meeting ID: 161 217 3978
+Passcode: iJfqH6
+One tap mobile
++16692545252,,1612173978#,,,,,,0#,,684741# US (San Jose)
++16468287666,,1612173978#,,,,,,0#,,684741# US (New York)
+
+Dial by your location
+        +1 669 254 5252 US (San Jose)
+        +1 646 828 7666 US (New York)
+Meeting ID: 161 217 3978
+Passcode: 684741
+Find your local number: https://gsa.zoomgov.com/u/adSq8ljxjC
+
+
+
 
  
 
