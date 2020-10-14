@@ -2,7 +2,7 @@ Government agencies are investing in a variety of identity solutions, including 
 
 ## Upcoming Meetings
 
-* [20 October 2020: Login.gov](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-Login.gov) (2pm ET)
+* [20 October 2020: How does login.gov protect user’s data?](https://github.com/18F/identity-community/wiki/Identity-Technical-Community-Event:-How-does-login.gov-protect-user%E2%80%99s-data%3F) (2pm ET)
 
 
 ## Past Meetings
